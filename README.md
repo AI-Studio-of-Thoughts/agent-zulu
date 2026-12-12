@@ -15,7 +15,8 @@
 > button does not stop the microphone stream.
 >
 > - Full findings: [`AUDIT_REPORT.md`](./AUDIT_REPORT.md)
-> - Fix plan: [`RESCUE_PLAN.md`](./RESCUE_PLAN.md)
+> - Fix plan: [`RESCUE_PLAN.md`](./RESCUE_PLAN.md) (v1.1, amended after an external review)
+> - Progress, evidence and approvals: [`RESCUE_EXECUTION_REGISTER.md`](./RESCUE_EXECUTION_REGISTER.md)
 >
 > Until Phase 0 of the rescue plan is closed, do not add new AI capabilities and do not invite real users.
 
