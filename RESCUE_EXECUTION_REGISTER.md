@@ -25,7 +25,7 @@ each gate. The [live findings register](https://claude.ai/artifact/G1bLxcWi8BpGF
 
 | ID | Decision | Evidence reviewed | Approved by | Date |
 | --- | --- | --- | --- | --- |
-| A-00 | Adopt `RESCUE_PLAN.md` v1.1 as the baseline; authorise **Day 0 and Phase 0 only** | v1.1 review record (§13) | | |
+| A-00 | Adopt `RESCUE_PLAN.md` v1.1 as the baseline; authorise **Day 0 and Phase 0 only** | v1.1 review record (§13) | Sifiso Cyprian Shezi | 2026-12-12 |
 | A-G0 | Close Gate 0 (API security baseline); authorise Phase 1 and relax Vercel protection | Gate 0 checklist below | | |
 | A-G1 | Close Gate 1 (backend baseline); authorise Phase 2 | | | |
 | A-G2 | Close Gate 2 (data governance); authorise Phase 3 | | | |
@@ -83,7 +83,9 @@ each gate. The [live findings register](https://claude.ai/artifact/G1bLxcWi8BpGF
 
 ## Phases 1–4
 
-Rows are added when Gate 0 closes, using the steps in `RESCUE_PLAN.md` §5–§8 and the same columns.
+Rows are added when Gate 0 closes, using the steps in `RESCUE_PLAN.md` §5–§8 and the same columns. 
+
+| 2026-12-12 | A-00 signed: plan v1.1 adopted; Day 0 and Phase 0 authorised | Sifiso Cyprian Shezi |
 
 ## Change log of this register
 
