@@ -1,5 +1,24 @@
 # Agent Zulu
 
+> ## ⚠️ Project status: under rescue (audit of 12 December 2026)
+>
+> | | |
+> | --- | --- |
+> | **Audit date** | 12 December 2026 |
+> | **Last commit audited** | [`0562b7e`](https://github.com/AI-Studio-of-Thoughts/agent-zulu/commit/0562b7e8dab4cedc793a5c0d4555b121da5d3142) — 28 March 2026 |
+> | **Last merge** | [`2d430b6`](https://github.com/AI-Studio-of-Thoughts/agent-zulu/commit/2d430b6a2c6c1e0adb697ba6f127a179aee898d2) — 12 March 2026 |
+> | **Idle time at audit** | 259 days (about 8.5 months) since the last commit; 275 days (9 months) since the last merge |
+> | **Verdict** | Not ready for real users: 2 Critical and 7 High findings |
+>
+> The architecture is worth keeping. The deployment is not safe as it stands: all 11 `/api/*` endpoints can be
+> called without signing in (two of them spend on Claude Opus), session logs are publicly readable, and the mute
+> button does not stop the microphone stream.
+>
+> - Full findings: [`AUDIT_REPORT.md`](./AUDIT_REPORT.md)
+> - Fix plan: [`RESCUE_PLAN.md`](./RESCUE_PLAN.md)
+>
+> Until Phase 0 of the rescue plan is closed, do not add new AI capabilities and do not invite real users.
+
 ## Mission
 
 Agent Zulu is the sovereign, real-time multimodal interface layer for a future frontier-scale African AI system. It is not the model — it is the **cockpit**. Its purpose is to give humans a natural, continuous, camera-first and voice-first way to interact with advanced AI systems without typing, screens of text, or chat paradigms.
